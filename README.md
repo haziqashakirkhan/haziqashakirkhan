@@ -2,9 +2,9 @@
 
 <div align="center">
 
-# Haziqa Shakir Khan
-AI Engineering · LLM Apps · Machine Learning · Python
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=42&duration=2500&color=4FE3A5&center=true&vCenter=true&repeat=false&width=600&height=70&lines=Haziqa+Shakir+Khan" alt="Haziqa Shakir Khan" />
 
+**AI Engineering · LLM Apps · Machine Learning · Python**
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1200&color=4FE3A5&background=0D1117&center=true&vCenter=true&width=560&height=60&lines=%24+whoami+%3E+emerging+AI+engineer;%24+python+build_idea.py;status%3A+open+to+opportunities" alt="Terminal introduction" />
 
 ![](https://img.shields.io/badge/Open_to-Opportunities-1F4D3A?style=flat&labelColor=0D1117)
@@ -12,7 +12,7 @@ AI Engineering · LLM Apps · Machine Learning · Python
 
 </div>
 
-## whoami
+## who am I
 I’m **Haziqa**. I started in Biology and chose to build with code. I create AI applications with Python and care about technology that solves real problems, especially in healthcare.
 
 | **Build** | **Explore** | **Show up** |
@@ -57,10 +57,6 @@ A learning project serving a tumour classification model through a web app.<br>
 `scikit-learn` `FastAPI`
 
 ---
-
-## beyond the code
-- **Saylani FemHack ×3:** Sahulat AI, diabetes prediction and business analytics.
-- **Women Tech Quest:** Bill Decoder.
 
 ## contribution trail
 ![Contribution snake](https://raw.githubusercontent.com/haziqashakirkhan/haziqashakirkhan/output/github-snake-dark.svg)
