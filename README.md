@@ -1,174 +1,77 @@
-<div align="center">
-
-
-
-# Hi, I'm Haziqa Shakir Khan 👋
-
-### Teen Data Science Student · Python Developer · AI/ML Explorer
-
-<p>
-  <i>Turning curiosity into code and ideas into real-world projects.</i>
-</p>
-
-</div>
-
----
-
-### 🌍 About Me
-
-* 🎓 Teen Data Science student exploring **Python, AI/ML, and software development**
-* 🛠️ Building projects to turn what I learn into **practical applications**
-* 📚 Currently learning **FastAPI, machine learning, backend development, and AI engineering**
-* 🏥 Interested in using technology to solve **real-world problems, especially in healthcare**
-* 🧩 I learn by **building, debugging, experimenting, and improving**
-
----
-
-### 🧰 Tech Arsenal
-
-#### Languages
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
-  <img src="https://skillicons.dev/icons?i=javascript" width="45" height="45" alt="JavaScript"/>
-  <img src="https://skillicons.dev/icons?i=html" width="45" height="45" alt="HTML"/>
-  <img src="https://skillicons.dev/icons?i=css" width="45" height="45" alt="CSS"/>
-</p>
-
-#### Data Science & AI
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="45" height="45" alt="NumPy"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="45" height="45" alt="Pandas"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="45" height="45" alt="Scikit-learn"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="45" height="45" alt="TensorFlow"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="45" height="45" alt="OpenCV"/>
-</p>
-
-#### Backend & Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=fastapi" width="45" height="45" alt="FastAPI"/>
-  <img src="https://skillicons.dev/icons?i=flask" width="45" height="45" alt="Flask"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
-  <img src="https://skillicons.dev/icons?i=github" width="45" height="45" alt="GitHub"/>
-  <img src="https://skillicons.dev/icons?i=vscode" width="45" height="45" alt="VS Code"/>
-</p>
------
----
-
----
-
-## 📈 GitHub Stats
+![](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F4D3A,100:4FE3A5&height=140&section=header)
 
 <div align="center">
 
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=haziqashakirkhan&theme=tokyonight"
-  width="48%"
-  alt="GitHub Stats"
-/>
+# Haziqa Shakir Khan
+AI Engineering · LLM Apps · Machine Learning · Python
 
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=haziqashakirkhan&theme=tokyonight"
-  width="48%"
-  alt="Top Languages"
-/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1200&color=4FE3A5&background=0D1117&center=true&vCenter=true&width=560&height=60&lines=%24+whoami+%3E+emerging+AI+engineer;%24+python+build_idea.py;status%3A+open+to+opportunities" alt="Terminal introduction" />
 
-<br><br>
-
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=haziqashakirkhan&theme=tokyonight"
-  width="96%"
-  alt="GitHub Profile Details"
-/>
+![](https://img.shields.io/badge/Open_to-Opportunities-1F4D3A?style=flat&labelColor=0D1117)
+![](https://img.shields.io/badge/Learning_by-Building-1F4D3A?style=flat&labelColor=0D1117)
 
 </div>
----
 
-### 🚀 Featured Projects
+## whoami
+I’m **Haziqa**. I started in Biology and chose to build with code. I create AI applications with Python and care about technology that solves real problems, especially in healthcare.
 
-| Project                                                             | Tech                            | Description                                                                                            |
-| :------------------------------------------------------------------ | :------------------------------ | :----------------------------------------------------------------------------------------------------- |
-| **[Healthcare AI](https://github.com/haziqashakirkhan)**            | Python · ML · FastAPI           | AI-powered healthcare application focused on turning machine learning into a practical user experience |
-| **[Breast Cancer Prediction](https://github.com/haziqashakirkhan)** | Python · Scikit-learn · FastAPI | Machine learning model transformed into an interactive prediction application                          |
-| **[Iris Classification API](https://github.com/haziqashakirkhan)**  | Python · FastAPI · Scikit-learn | REST API serving structured, real-time machine learning predictions                                    |
-| **[Emotion Recognition](https://github.com/haziqashakirkhan)**      | Python · TensorFlow · OpenCV    | Deep learning and computer vision project for facial emotion recognition                               |
-| **[Rainfall Prediction](https://github.com/haziqashakirkhan)**      | Python · Pandas · Scikit-learn  | Machine learning project working with weather and environmental data                                   |
+| **Build** | **Explore** | **Show up** |
+|:--:|:--:|:--:|
+| ML models, APIs and AI apps | LLMs, RAG and agent workflows | FemHack, Women Tech Quest and tech events |
 
 ---
 
-### 🌱 Currently Learning
+## tech stack
+**language & web**<br>
+<img src="https://skillicons.dev/icons?i=py,js,html,css&theme=dark" alt="Python, JavaScript, HTML, CSS" />
 
-`Python Development` → `Machine Learning` → `FastAPI` → `Backend Development` → `AI Engineering` → `ML Deployment`
+**machine learning & vision**<br>
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,opencv&theme=dark" alt="scikit-learn, TensorFlow, OpenCV" />
 
-Growing from **Data Science into building complete AI applications**, one project at a time.
+**backend & tools**<br>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,git,github,vscode&theme=dark" alt="FastAPI, Flask, Git, GitHub, VS Code" />
 
----
-
-### 🤝 Looking to Collaborate On
-
-* 🤖 AI / Machine Learning projects
-* 📊 Data Science projects
-* 🐍 Python applications
-* ⚙️ Backend APIs
-* 🌱 Beginner-friendly open-source projects
-
-I'm interested in projects where I can **learn, contribute, and build something useful**.
+also exploring › NumPy · Pandas · LangChain · LangGraph · CrewAI
 
 ---
 
-### 💬 Ask Me About
+## projects
+### [Pathora AI](https://github.com/haziqashakirkhan/pathora_AI-)
+Brings scholarships, internships and training programs closer to students and early-career people.<br>
+`Python` `AI`
 
-`Python` · `Data Science` · `Machine Learning` · `FastAPI` · `Scikit-learn` · `TensorFlow`
+### [Lumen Lotus](https://github.com/haziqashakirkhan/lumen_lotus)
+A 3D crystal lotus that responds to your hand through a webcam.<br>
+`OpenCV` `MediaPipe` `FastAPI` `Three.js`
+
+### [WayWeave](https://github.com/haziqashakirkhan/WayWeave_AI_Travel_planner)
+Creates travel itineraries around budget, interests and destination.<br>
+`Gemini` `Prompt Engineering`
+
+### [RAG Chatbot](https://github.com/haziqashakirkhan/rag_chromadb_bot)
+A knowledge-based assistant built around retrieval.<br>
+`Python` `ChromaDB` `RAG`
+
+### [Breast Cancer Prediction](https://github.com/haziqashakirkhan/breast_cancer_UI)
+A learning project serving a tumour classification model through a web app.<br>
+`scikit-learn` `FastAPI`
 
 ---
 
-### ⚡ Fun Fact
+## beyond the code
+- **Saylani FemHack ×3:** Sahulat AI, diabetes prediction and business analytics.
+- **Women Tech Quest:** Bill Decoder.
 
-> I don't really learn by watching tutorials endlessly. I learn by building something, breaking it, figuring out why it broke, and trying again.
-
----
-
-### 💭 Developer Quote
-
-> *"Code is easy to write and hard to read. Slow down for the reading part."*
+## contribution trail
+![Contribution snake](https://raw.githubusercontent.com/haziqashakirkhan/haziqashakirkhan/output/github-snake-dark.svg)
 
 ---
-
-### 🐍 Contribution Snake
 
 <div align="center">
 
-<img
-  src="https://raw.githubusercontent.com/haziqashakirkhan/haziqashakirkhan/output/github-snake-dark.svg"
-  alt="Haziqa's GitHub Contribution Snake"
-  width="100%"
-/>
+### let’s build something.
+[Portfolio](https://haziqashakirkhan-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/haziqa-shakir-khan/) · [X](https://x.com/haziqa_khan)
 
 </div>
 
----
-
-### 🤝 Let's Connect
-
-<p align="left">
-
-<a href="YOUR_LINKEDIN_URL" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" width="45" height="45" alt="LinkedIn"/>
-</a>
-
-<a href="https://haziqashakirkhan-portfolio.vercel.app/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=vercel" width="45" height="45" alt="Portfolio"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL_ADDRESS">
-  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="45" height="45" alt="Email"/>
-</a>
-
-</p>
-
-<div align="center">
-
-**Dreaming in ideas, learning through code, and building little things that matter. ♡**
-
-</div>
-
-
+![](https://capsule-render.vercel.app/api?type=waving&color=0:4FE3A5,50:1F4D3A,100:0D1117&height=110&section=footer)
